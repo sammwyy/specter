@@ -1,0 +1,14 @@
+build/bin
+node_modules
+frontend/dist
+certs
+frontend/package.json.md5
+
+*.exe
+*.key
+*.crt
+*.csr
+*.pem
+*.key
+*.crt
+*.csr
